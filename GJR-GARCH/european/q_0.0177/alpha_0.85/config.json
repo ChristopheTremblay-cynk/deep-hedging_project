@@ -1,0 +1,1 @@
+{"strike": 100, "S0": 100, "V0": 2.975907527844364, "T": 0.25, "r": 0.0266, "div": 0.0177, "tc": 0, "cash_constraint": true, "constraint_max": 100, "hidden_size": 56, "num_layers": 4, "use_prev_delta": false, "alpha": 0.85}
